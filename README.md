@@ -1,16 +1,17 @@
-## Hi there 👋
+<div id="user-content-toc" align="center">
+  <ul>
+    <summary><h1> 💻 <br>  Software Engineer & Competitive Programmer </h1></summary>
+  </ul>
+</div>
+<h3 align="center"> System Analysis and Development</h3>
 
-<!--
-**scazr/scazr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+## About me
+- Graduated in System Analysis and Development
+- Passionate about functional programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Languages and Knowledge
+
+
+
+## Current Projects
