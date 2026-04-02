@@ -37,7 +37,7 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/scazr/num">🤖 <a href="https://github.com/scazr/NumHask"><b>NumHask</b></a> & <a href="https://github.com/scazr/q-learning-haskell"><b>Q-Learning in Haskell</b></a> - NumHask is a library created for matrix operations in haskell, similar to NumPy; Q-Learning in Haskell is a implementation of the machine learning q-learning model using NumHask library.
+🤖 <a href="https://github.com/scazr/num"><a href="https://github.com/scazr/NumHask"><b>NumHask</b></a> & <a href="https://github.com/scazr/q-learning-haskell"><b>Q-Learning in Haskell</b></a> - NumHask is a library created for matrix operations in haskell, similar to NumPy; Q-Learning in Haskell is a implementation of the machine learning q-learning model using NumHask library.
 </p>
 
 <p align="center">
