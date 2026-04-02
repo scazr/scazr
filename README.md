@@ -29,15 +29,15 @@
 <h2 align="center">🚀 Featured Projects</h2>
 
 <p align="center">
-  <a href="https://github.com/scazr/scatify"></a>
-</p>
-
-<p align="center">
 <a href="https://github.com/scazr/scatify">🎵 <b>Scatify</b></a> - Music player app built with SDL, featuring extremely highgly customizable playlists like no other.
 </p>
 
 <p align="center">
   <a href="https://github.com/scazr/algorithms"><b>🍎 Bad Apple!! on Command Prompt</b></a> - A program that plays <i>Bad Apple!!</i> music clip, with shadow art and music in sync. Reads the frames in the folder to display the video.
+</p>
+
+<p align="center">
+<a href="https://github.com/scazr/num">🤖 <a href="https://github.com/scazr/NumHask"><b>NumHask</b></a> & <a href="https://github.com/scazr/q-learning-haskell"><b>Q-Learning in Haskell</b></a> - NumHask is a library created for matrix operations in haskell, similar to NumPy; Q-Learning in Haskell is a implementation of the machine learning q-learning model using NumHask library.
 </p>
 
 <p align="center">
