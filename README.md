@@ -33,7 +33,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/scazr/algorithms"><b>🍎 Bad Apple!! on Command Prompt</b></a> - A program that plays <i>Bad Apple!!</i> music clip, with shadow art and music in sync. Reads the frames in the folder to display the video.
+  <a href="https://github.com/scazr/bad-apple-cmd"><b>🍎 Bad Apple!! on Command Prompt</b></a> - A program that plays <i>Bad Apple!!</i> music clip, with shadow art and music in sync. Reads the frames in the folder to display the video.
 </p>
 
 <p align="center">
